@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+body {
+    min-height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Backgrounds */
+.home-bg { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+.register-bg { background: linear-gradient(120deg, #1d4350, #a43931); }
+.admin-bg { background: linear-gradient(135deg, #232526, #414345); }
+.movies-bg { background: linear-gradient(135deg, #141e30, #243b55); }
+.book-bg { background: linear-gradient(135deg, #ff512f, #dd2476); }
+.booking-bg { background: linear-gradient(120deg, #232526, #1c1c1c); }
+
+.title {
+    position: absolute;
+    top: 100px;
+    font-size: 40px;
+    animation: fade 2s;
+}
+
+.menu {
+    position: absolute;
+    top: 200px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 22px;
+    background: orange;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px orange;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+    animation: slide 1s;
+}
+
+.wide {
+    width: 400px;
+}
+
+.ticket {
+    border: 3px dashed white;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+ul {
+    list-style: none;
+}
+
+@keyframes slide {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
